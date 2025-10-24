@@ -1,6 +1,3 @@
-import person.Person;
-import house.House;
-import nature.Plant;
 import scenery.AfricanSceneryFactory;
 import scenery.AsianSceneryFactory;
 import scenery.EuropeanSceneryFactory;
@@ -32,15 +29,7 @@ public class Main {
      * @param factory The scenery factory to use (e.g., European, Asian, African).
      */
     public static void createAndDisplayScenery(SceneryFactory factory) {
-        // Use the factory to create a family of related objects
-        Person person = factory.createPerson();
-        Plant plant = factory.createPlant();
-        House house = factory.createHouse();
-
-        // Display the components of the scenery
-        System.out.println(person.draw());
-        System.out.println(plant.render());
-        System.out.println(house.build());
+        System.out.println(factory.draw());
     }
 }
 

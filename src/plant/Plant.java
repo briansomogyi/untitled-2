@@ -1,4 +1,4 @@
-package nature;
+package plant;
 
 public interface Plant {
     String render();

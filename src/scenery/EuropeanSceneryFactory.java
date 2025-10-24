@@ -2,8 +2,8 @@ package scenery;
 
 import house.EuropeanHouse;
 import house.House;
-import nature.EuropeanPlant;
-import nature.Plant;
+import plant.EuropeanPlant;
+import plant.Plant;
 import person.EuropeanPerson;
 import person.Person;
 
@@ -22,5 +22,10 @@ public class EuropeanSceneryFactory implements SceneryFactory {
     @Override
     public House createHouse() {
         return new EuropeanHouse();
+    }
+
+    @Override
+    public String draw() {
+        return createHouse().build() + "\n" + createPlant().render() +"\n"+ createHouse().build();
     }
 }

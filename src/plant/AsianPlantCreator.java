@@ -1,4 +1,4 @@
-package nature;
+package plant;
 
 public class AsianPlantCreator extends PlantCreator {
     @Override

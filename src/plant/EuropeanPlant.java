@@ -1,4 +1,4 @@
-package nature;
+package plant;
 
 public class EuropeanPlant implements Plant {
     @Override
